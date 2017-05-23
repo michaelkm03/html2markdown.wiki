@@ -63,3 +63,5 @@ if __name__ == '__main__':
         get_page_content_from_result(result)
         page_names.append(result["title"])
     write_home_page(page_names)
+
+
