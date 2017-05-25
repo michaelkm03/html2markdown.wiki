@@ -5,7 +5,7 @@ Prioritized Factors: 
 * Desired Geographic Breakdown - Favoring US/Canada/UK 
 * Gender Breakdown - Favoring females
 * % comparison of past 90 to 30 Day sub growth compared to past 30 day to present sub growth - Favoring more recent growth  * This was calculated using the following formula:
-  ![](wiki-attachment:IMG_20160707_190044308.jpg)
+  ![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/IMG_20160707_190044308.jpg)
 
 
 * Dominant Content Platform - Favoring in the following order: YouTube, Facebook, Instagram, Twitter, Vine

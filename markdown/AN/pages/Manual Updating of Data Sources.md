@@ -6,17 +6,17 @@ To update the ["Crash Data"](https://drive.google.com/a/getvictorious.com/file/d
 
 Once the data has populated, add the top 5 overall apps by WAU and their respective os WAU into the data excel file: 
 
-![](wiki-attachment:Screen Shot 2016-03-04 at 11.47.57 AM.png)
+![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/Screen Shot 2016-03-04 at 11.47.57 AM.png)
 
-![](wiki-attachment:Screen Shot 2016-03-04 at 11.50.55 AM.png)
+![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/Screen Shot 2016-03-04 at 11.50.55 AM.png)
 
 Then, you will need to open up Fabric ([https://fabric.io/dashboard](https://fabric.io/dashboard)) and select an app and os that is listed in the top 5 apps you just pulled.
 
- ![](wiki-attachment:Screen Shot 2016-03-04 at 11.39.43 AM.png)
+ ![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/Screen Shot 2016-03-04 at 11.39.43 AM.png)
 
 Once you have selected one of the apps, make sure you change the date range to reflect the week you are interested in highlighted in the red box in the picture below. Once you have the date range set, take the crashes and users affected into the excel file for the relevant app and os. Make sure you do this for every app and os. You should have to pull 10 sets of data from Fabric, two for each of the top 5 apps for the week. 
 
-![](wiki-attachment:Screen Shot 2016-03-04 at 11.56.17 AM.png)
+![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/Screen Shot 2016-03-04 at 11.56.17 AM.png)
 
 Once you are done, save, close, and upload the revised version in the Google Drive folder. 
 

@@ -8,7 +8,7 @@ As the three vic tables are populated with the data provided by the new analytic
 
 The table below shows the metrics comparisons using the two services, using the Data Cortex numbers as the baseline. There is a significantly higher number of installs and DAU when calculating off the data from the new microservice than from the data from the existing Data Cortex service. The preceding 4 days (4/22 to 4/25) we see lower installs, session, and time in app numbers, with the latter two normalizing to the Data Cortex numbers after the 4 day period. Retention is also impacted, calculated as a measure of installs and dau. All other metrics have parity with Data Cortex.
 
-![](wiki-attachment:image2016-4-27 17:46:59.png)
+![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/image2016-4-27 17:46:59.png)
 
 ### Installs Variance: 
 
@@ -16,7 +16,7 @@ Once the rolling 4 days have completed, there are around 20% to 22% higher insta
 
 Example of Data Cortex single user mapping for apparent multiple users: 
 
-![](wiki-attachment:image2016-4-26 19:11:12.png)
+![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/image2016-4-26 19:11:12.png)
 
 As a note, we only consider the first install from a user when calculating installs. For that reason, subsequent installs by the same user, even on a difference device, should not be counted towards a day's install count. However, since this new analytics microservice is a new service and does not have the history for lifetime installs, we cannot "dedupe" these subsequent installs if the first install occurred before this new analytics microservice began logging data. About 26% of the additional installs are driven by users whose initial installs were prior to the launch of the new microservice but are being counted as initial installs The impact of this will be mitigated over time with increased install rates from future services launching on the new microservice. 
 

@@ -15,7 +15,7 @@ for file in os.listdir(root_directory):
             s = read_data.replace("![](wiki-attachment:", "![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/")
             s = s.replace(regex,'modified')
             new_f.write(s)
-            li.append(f)
+            li.append(f.name)
 
 
 print li
