@@ -5,6 +5,7 @@ import urllib
 
 root_directory = "/Users/michaelmontgomery/Desktop/html2markdown/confluence-to-deveo-converter/markdown/AN/pages"
 regex = r"(?=!).*(?<=[.png,.jpg,.jpeg])"
+li = []
 
 for file in os.listdir(root_directory):
     if fnmatch.fnmatch(file, '*.md'):
@@ -14,3 +15,7 @@ for file in os.listdir(root_directory):
             s = read_data.replace("![](wiki-attachment:", "![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/")
             s = s.replace(regex,'modified')
             new_f.write(s)
+            li.append(f)
+
+
+print li
