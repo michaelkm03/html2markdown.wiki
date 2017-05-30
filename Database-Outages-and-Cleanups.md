@@ -3,13 +3,6 @@ The following tables lists any relevant outages or other bugs with the analytics
 |Date of Issue Start|Date of Issue End|Tables Impacted|Issue Description|Clean Up Done|
 |-------------------|-----------------|---------------|-----------------|-------------|
 |2016-07-08 22:53:58|2016-07-11 20:32:59|vic_raw_event, vic_install, vic_dau, vic_event|The analytics service went down and no analytics events were making it to the database during this time period.|All tracking events had been logged so these logs were just replayed. Once the logs were replayed, the local_datetime was updated to correctly reflect the PST version of the UTC event_datetime field.Events included in the replay:* session start/end
-* tile view
-* view
-* component view
-* app performance
-* ftue
-
-Full details can be found [here.](https://docs.google.com/spreadsheets/d/1QP7oPajZPWpm6OYV26zIXWqqRS8243PpMAuW8-Cw6u0/edit#gid=0)|
 |2016-07-12 17:54:50|2016-07-13 02:18:12|vic_raw_event, vic_install, vic_dau|The events during this period were not ingesting a PST local_datetime field.|Updated to include PST local_datetime using the UTC event_datetime field.|
 |2016-07-08 21:27:19|2016-07-08 22:53:58|vic_install|The install events were not being sent to the vic_install table, though they were logged in the vic_raw_event tables.|Made copies of the installs in the vic_raw_event tables to the vic_install table.|
 |2016-07-11 20:32:59|2016-07-12 18:44:52|vic_install|The install events were not being sent to the vic_install table, though they were logged in the vic_raw_event tables.|Made copies of the installs in the vic_raw_event tables to the vic_install table.|
