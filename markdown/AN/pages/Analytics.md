@@ -1,19 +1,6 @@
 **Pages:** 
-
-* 
-* 
-* 
-*   * 
-
-
-* 
-* 
-* 
-* 
 * [5.0 and VIP Analytics](https://wiki.victorious.com/display/PROD/VIP+Analytics)
 * *If there are additional pages that you think will be useful, please let  know*
-
- 
 
 ## The team
 
