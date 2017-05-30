@@ -1,7 +1,7 @@
 These queries are meant to work with the data cortex interface or using DB Visualizer. Please let  know if there are additional queries that you would like to see added. 
 
 **Installs:**
-
+```
 SELECT 
   A.app
   , [apps.name](http://apps.name) as SQL_app_name 
@@ -23,9 +23,11 @@ SELECT
   WHERE row_num = 1
   GROUP BY 1,2,3,4,5
   ORDER BY 1,2,3,4,5
+```
 
 **Registrations: **
 
+```
 SELECT 
   app,
   [apps.name](http://apps.name) as SQL_app_name, 
@@ -63,9 +65,11 @@ SELECT
   WHERE row_num = 1
   AND l.app_status IN ('live','inactive')
   GROUP BY 1,2,3,4,5
+```
 
 **Engagements**
 
+```
 SELECT app, cast(TO_CHAR(local_datetime::DATE, 'YYYY-MM-DD') as date) as date
   ,event."os",COUNT(*) AS engagements,COUNT(DISTINCT event.user_id) AS engagers
 
@@ -73,9 +77,11 @@ FROM event event
 
 WHERE event."kingdom" LIKE 'engagement'
   GROUP BY 1,2,3
+```
 
 **Views and Video Views**
 
+```
 SELECT app
   , cast(TO_CHAR(local_datetime::DATE, 'YYYY-MM-DD') as date) as date
   , event."os"
@@ -87,9 +93,11 @@ SELECT app
 WHERE event."kingdom" LIKE 'view'
   and event."phylum" LIKE 'start'
   GROUP BY 1,2,3
+```
 
 **Tile Views**
 
+```
 SELECT app, cast(TO_CHAR(local_datetime::DATE, 'YYYY-MM-DD') as date) as date
   ,event."os",COUNT(*) AS tile_views,COUNT(DISTINCT event.user_id) AS tile_viewers
 
@@ -98,9 +106,11 @@ FROM event event
 WHERE event."kingdom" LIKE 'tile_view'
   and event."phylum" LIKE 'start'
   GROUP BY 1,2,3
+```
 
 **Creations**
 
+```
 SELECT 
   app,
   cast(TO_CHAR(local_datetime::DATE, 'YYYY-MM-DD') as date) as date,
@@ -112,9 +122,11 @@ FROM event event
 
 WHERE event."kingdom" LIKE '%creation%'
   GROUP BY 1,2,3
+```
 
 **Time in App**
 
+```
 SELECT 
   app,
   cast(TO_CHAR(local_datetime::DATE, 'YYYY-MM-DD') as date) as date,
@@ -127,9 +139,11 @@ SELECT
   AND event."phylum" LIKE 'session_end'
   AND event.float1>=0
   GROUP BY 1,2,3
+```
 
 **Reposts**
 
+```
 SELECT app, cast(TO_CHAR(local_datetime::DATE, 'YYYY-MM-DD') as date) as date
   ,event."os",COUNT(*) AS reposts,COUNT(DISTINCT event.user_id) AS reposters
 
@@ -138,9 +152,11 @@ FROM event
 WHERE event."kingdom" LIKE 'engagement'
   and event."phylum" LIKE 'repost'
   GROUP BY 1,2,3
+```
 
 **Retention**
 
+```
 SELECT
   app,
   [apps.name](http://apps.name) as SQL_app_name,
@@ -257,6 +273,5 @@ SELECT
   ON app=apps.redshift_app_name
   GROUP BY 1,2,3,4
   ORDER BY 1,2,3,4
-  
-  
+```
 
