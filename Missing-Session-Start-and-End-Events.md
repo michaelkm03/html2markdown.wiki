@@ -1,6 +1,6 @@
 While investigating the sequential numbering analytics tracking designed to track the sequence of user actions while in app, it was discovered that there are a number of sessions that are missing either the corresponding session start and/or the session end event. These events both are used in reporting, with the session start event used to determine the active user metrics and the session start to determine the time in app by a user. In order to determine the full impact of these missing events, the following analysis was done to determine what % of these are events are missing starting from 4/16/2016 through 5/18/2016.
 
-![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/Starts and Ends by OS.png)
+![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/Starts%20and%20Ends%20by%20OS.png)
 
 Missing Session Starts impact the two clients differently. For iOS, 99% of sessions have corresponding session starts, essentially indicating that the missing session start events impact Android solely, which only have just under 70% of the corresponding session starts. However, there both clients are missing a significant volume of the session ends, iOS missing more, about 47% of all sessions end events, while Android is missing about 35% of all session end events. 
 
@@ -8,7 +8,9 @@ A deep dive into both clients show that the newer App Versions drive many of the
 
 *Rates of missing events by App Version by Android and iOS, respectively: *
 
-*![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/Starts and Ends By App Ver for Android.png)  ![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/Starts and Ends By App Ver for iOS.png)*
+![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/Starts%20and%20Ends%20By%20App%20Ver%20for%20Android.png)  
+
+![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/Starts%20and%20Ends%20By App%20Ver%20for%20iOS.png)
 
 In contrast to the sessions that are missing either the session start or the session end events, 1.2% of all Android sessions are missing both the session start and session end event, with that number dropping to 0.4% for all iOS sessions, aggregating to 99% for the network. This means, that most of these sessions are capturing either start or end event, necessary for the Back End team's purposes. 
 
