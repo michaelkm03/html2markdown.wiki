@@ -10,7 +10,7 @@ A deep dive into both clients show that the newer App Versions drive many of the
 
 ![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/Starts%20and%20Ends%20By%20App%20Ver%20for%20Android.png)  
 
-![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/Starts%20and%20Ends%20By App%20Ver%20for%20iOS.png)
+![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/Starts%20and%20Ends%20By%20App%20Ver%20for%20iOS.png)
 
 In contrast to the sessions that are missing either the session start or the session end events, 1.2% of all Android sessions are missing both the session start and session end event, with that number dropping to 0.4% for all iOS sessions, aggregating to 99% for the network. This means, that most of these sessions are capturing either start or end event, necessary for the Back End team's purposes. 
 
