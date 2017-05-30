@@ -6,7 +6,7 @@ To update the ["Crash Data"](https://drive.google.com/a/getvictorious.com/file/d
 
 Once the data has populated, add the top 5 overall apps by WAU and their respective os WAU into the data excel file: 
 
-![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/Screen%20Shot%202016-03-04 at%2011.47.57%20AM.png)
+![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/Screen%20Shot%202016-03-04%20at%2011.47.57%20AM.png)
 
 ![](https://github.com/michaelkm03/html2markdown/blob/master/markdown/AN/pages/attachments/Screen%20Shot%202016-03-04%20at%2011.50.55%20AM.png)
 
@@ -27,7 +27,7 @@ WAU Queries:
 --Lists WAU in descending order by App overall and by OS. The date filter in bold needs to be changed to the date of the Sunday before the week in question.
 ```
  
-
+```
 SELECT app
 
 , week_ending
@@ -61,4 +61,4 @@ GROUP BY 1,2,3
 GROUP BY 1,2
 
 ORDER BY 3 desc
-
+```
