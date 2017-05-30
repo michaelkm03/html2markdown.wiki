@@ -11,3 +11,10 @@ The following tables lists any relevant outages or other bugs with the analytics
 |2016-09-23 15:20:00|2016-09-23 15:35:00|vic_raw_event, vic_install, vic_dau, vic_event|Due to an issue with AWS, events were taking a long time to ingest into the database, resulting in time outs for the ingestion and duplicate events and a period of time (~7 min) where production was completely down and there were no events being sent to the database.|The duplicate events were deduped. No action taken on 7 minute outage.|
 |2016-09-29 22:00:00|2016-10-05 07:00:00|vic_raw_event, vic_install, vic_dau, vic_event|5.2 on iOS was not making install, session start, session end, and ftue calls. 5.2.2 was created and released to the store with the appropriate calls.|Database events were not replaced. Rather, the vic_comp tables and the two main 5.0 tableau workbooks (5.0 comprehensive and 5.0 Scorecards) that utilize these events were updated to pull aggregated data using workarounds.|
 
+* tile view
+* view
+* component view
+* app performance
+* ftue
+
+Full details can be found [here.](https://docs.google.com/spreadsheets/d/1QP7oPajZPWpm6OYV26zIXWqqRS8243PpMAuW8-Cw6u0/edit#gid=0)|
